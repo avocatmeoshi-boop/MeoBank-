@@ -1,2 +1,2 @@
-# MeoBank-
-MeoBank code
+# MeoBank
+MeoBank cryptofiat bank
